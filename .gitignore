@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+torch
+transformers>=4.44
+datasets
+accelerate
+peft
+bitsandbytes
+sentence-transformers
+sentencepiece
