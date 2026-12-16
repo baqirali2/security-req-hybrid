@@ -1,0 +1,9 @@
+_pycache_/
+*.pyc
+.env
+.ipynb_checkpoints/
+data/
+outputs/
+*.pt
+*.bin
+*.safetensors
